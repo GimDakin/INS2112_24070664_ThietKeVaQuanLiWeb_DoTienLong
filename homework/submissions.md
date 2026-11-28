@@ -5,3 +5,4 @@
 - Session 05 - https://drive.google.com/file/d/1TqjWNUL1ywdtdTiOZJOTDYbYXj1-xIRD/view?usp=drive_link
 - Session 06 - https://drive.google.com/drive/folders/1ugVhrrKENKFYmc_pLxFBGNZL8g0L0TRi?usp=drive_link
 - Session 07 - https://drive.google.com/drive/folders/15kvUo8mFQgbvKIkKXKrF5arWh9HOmt-z?usp=sharing
+- Session 08 - https://drive.google.com/drive/folders/1vnvwhbSCHps4tRMl5yxRm2jlKl6E3zNo?usp=drive_link
