@@ -7,4 +7,4 @@
 - Session 07 - https://drive.google.com/drive/folders/15kvUo8mFQgbvKIkKXKrF5arWh9HOmt-z?usp=sharing
 - Session 08 - https://drive.google.com/drive/folders/1vnvwhbSCHps4tRMl5yxRm2jlKl6E3zNo?usp=drive_link
 - Session 09 - https://drive.google.com/drive/folders/1vH5AiBwp6xWnfVrh5IDamDtbsJCiHmCD?usp=drive_link
-- Session 10 - 
+- Session 10 - https://drive.google.com/drive/folders/1a4dONERhma_jmMhRv4K8hZv1YE12hlH6?usp=drive_link
